@@ -70,13 +70,13 @@ Begin by copying and pasting the following into a text file, saving it as *aplus
               "w": 1.5,
               "h": 1.5
             },
-            "0,7",
+            "0,6",
             {
               "x": 0.75,
               "w": 1.5,
               "h": 1.5
             },
-            "0,6"
+            "0,7"
           ]
         ]
       }
